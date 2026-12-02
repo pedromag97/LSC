@@ -20,6 +20,10 @@ Site institucional do **Grupo LSC / Lusocabo** (lusocabo.com) — Telecomunicaç
 - Landing pages das campanhas: carregadores → `/carregadores.html` · solar → `/renovaveis.html#orcamento`.
 - Instagram: @grupo_lsc (já ligado no rodapé e no `sameAs`). Imagens dos anúncios em `anuncios/instagram/` (1:1, 4:5, 9:16; fotos reais + cores do site), geradas por `anuncios/gerar_imagens_instagram.py` (`python anuncios/gerar_imagens_instagram.py . anuncios/instagram`). A pasta `anuncios/` está no `.gitignore` — fica só local.
 
+## Assistentes de IA (AEO — ChatGPT, Claude, Perplexity)
+- O site é otimizado para aparecer nas respostas de assistentes: `llms.txt` na raiz (resumo da empresa/serviços/contactos — manter atualizado quando os serviços mudarem), `robots.txt` autoriza explicitamente os bots de IA, homepage com schema `Organization+LocalBusiness` (geo, áreas), e FAQ com schema `FAQPage` em `carregadores.html` e `renovaveis.html` (perguntas nas 3 línguas em `i18n.js`, cópia PT estática no JSON-LD do head — manter os dois sincronizados).
+- O ChatGPT pesquisa via índice do Bing — o dono deve registar o site no Bing Webmaster Tools e no Google Search Console (pendente).
+
 ## Regras e cuidados
 - **Codificação**: cuidado com scripts PowerShell gravados em ficheiro .ps1 e executados no PS 5.1 — texto acentuado fica duplamente codificado (já aconteceu; corrigido no commit fdf8d02). Preferir a ferramenta Edit para conteúdo com acentos.
 - **Testemunhos**: só conteúdo real fornecido pelo dono. Não inventar avaliações.
@@ -32,3 +36,4 @@ Site institucional do **Grupo LSC / Lusocabo** (lusocabo.com) — Telecomunicaç
 - [ ] Preencher IDs do Google Ads (`AW-…` + conversion label) em `site.js` quando o dono os enviar
 - [ ] Mais testemunhos reais quando o dono os recolher (grelha em `index.html` § `#testemunhos`)
 - [ ] (Se surgir) nº de alvará IMPIC para o rodapé
+- [ ] Dono: registar lusocabo.com no Bing Webmaster Tools (o ChatGPT usa o índice do Bing) e no Google Search Console, e submeter o sitemap em ambos
