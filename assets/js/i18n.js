@@ -386,6 +386,25 @@ window.I18N = {
     "sol.note": "* Campos obrigatórios. Fotografias do telhado e da fatura ajudam-nos a dimensionar melhor o sistema.",
     "sol.ctaTitle": "Veja centrais que já instalámos",
     "ren.quoteBtn": "Pedir orçamento solar",
+
+    /* FAQ */
+    "faq.title": "Perguntas frequentes",
+    "ev.q1": "Quanto custa instalar um carregador de veículo elétrico?",
+    "ev.a1": "Depende da distância do quadro elétrico ao local do carregador, da potência pretendida e do tipo de instalação. Por isso pedimos alguns dados e fotografias no formulário — o orçamento é gratuito e sem compromisso.",
+    "ev.q2": "Instalam carregadores de todas as marcas?",
+    "ev.a2": "Sim, trabalhamos com todas as marcas, incluindo Tesla. Podemos fornecer e instalar o equipamento, ou instalar um carregador que já tenha comprado.",
+    "ev.q3": "Posso instalar na garagem do condomínio?",
+    "ev.a3": "Sim. Instalamos em moradias, garagens de condomínio e empresas — avaliamos o percurso dos cabos, a potência disponível e as proteções necessárias.",
+    "ev.q4": "Em que zonas fazem instalações?",
+    "ev.a4": "Temos sede em Lousada e instalamos sobretudo no Norte de Portugal (Porto, Penafiel, Santo Tirso, Marco de Canaveses e arredores), mas avaliamos pedidos de todo o país.",
+    "sol.q1": "Quanto posso poupar com painéis solares?",
+    "sol.a1": "Depende do seu consumo e do perfil de utilização. Dimensionamos o sistema a partir do seu consumo real — por isso pedimos o valor médio da fatura no formulário — e apresentamos a estimativa na proposta.",
+    "sol.q2": "Tratam do licenciamento e da ligação à rede?",
+    "sol.a2": "Sim, o serviço é chave-na-mão: estudo, instalação, licenciamento e ligação à rede.",
+    "sol.q3": "Vale a pena instalar baterias?",
+    "sol.a3": "Depende do seu perfil de consumo, sobretudo do que consome à noite. Analisamos isso no estudo e recomendamos a solução com melhor retorno.",
+    "sol.q4": "Quanto tempo demora a instalação?",
+    "sol.a4": "Numa instalação residencial típica, a montagem demora poucos dias. O prazo concreto depende da dimensão do sistema e é indicado na proposta.",
   },
 
   /* ---------------- ENGLISH ---------------- */
@@ -764,6 +783,25 @@ window.I18N = {
     "sol.note": "* Required fields. Photos of the roof and your bill help us size the system better.",
     "sol.ctaTitle": "See plants we have already installed",
     "ren.quoteBtn": "Request a solar quote",
+
+    /* FAQ */
+    "faq.title": "Frequently asked questions",
+    "ev.q1": "How much does it cost to install an EV charger?",
+    "ev.a1": "It depends on the distance from the electrical panel to the charger, the desired power and the type of installation. That is why we ask for a few details and photos in the form — the quote is free and without obligation.",
+    "ev.q2": "Do you install chargers of all brands?",
+    "ev.a2": "Yes, we work with all brands, including Tesla. We can supply and install the equipment, or install a charger you have already bought.",
+    "ev.q3": "Can I install one in my building's garage?",
+    "ev.a3": "Yes. We install in houses, building garages and businesses — we assess the cable route, available power and required protections.",
+    "ev.q4": "Which areas do you cover?",
+    "ev.a4": "We are based in Lousada and install mainly in northern Portugal (Porto, Penafiel, Santo Tirso, Marco de Canaveses and surroundings), but we consider requests from anywhere in the country.",
+    "sol.q1": "How much can I save with solar panels?",
+    "sol.a1": "It depends on your consumption and usage profile. We size the system from your actual consumption — that is why we ask for your average bill in the form — and present the estimate in the proposal.",
+    "sol.q2": "Do you handle licensing and grid connection?",
+    "sol.a2": "Yes, the service is turnkey: study, installation, licensing and grid connection.",
+    "sol.q3": "Are batteries worth it?",
+    "sol.a3": "It depends on your consumption profile, especially how much you use at night. We analyse this in the study and recommend the solution with the best return.",
+    "sol.q4": "How long does the installation take?",
+    "sol.a4": "For a typical residential installation, assembly takes a few days. The exact timeline depends on the system size and is stated in the proposal.",
   },
 
   /* ---------------- FRANÇAIS ---------------- */
@@ -1142,5 +1180,24 @@ window.I18N = {
     "sol.note": "* Champs obligatoires. Des photos du toit et de votre facture nous aident à mieux dimensionner le système.",
     "sol.ctaTitle": "Voir des centrales déjà installées",
     "ren.quoteBtn": "Demander un devis solaire",
+
+    /* FAQ */
+    "faq.title": "Questions fréquentes",
+    "ev.q1": "Combien coûte l'installation d'une borne de recharge ?",
+    "ev.a1": "Cela dépend de la distance entre le tableau électrique et la borne, de la puissance souhaitée et du type d'installation. C'est pourquoi nous demandons quelques informations et photos dans le formulaire — le devis est gratuit et sans engagement.",
+    "ev.q2": "Installez-vous des bornes de toutes les marques ?",
+    "ev.a2": "Oui, nous travaillons avec toutes les marques, y compris Tesla. Nous pouvons fournir et installer l'équipement, ou installer une borne que vous avez déjà achetée.",
+    "ev.q3": "Puis-je installer une borne dans le garage de ma copropriété ?",
+    "ev.a3": "Oui. Nous installons dans les maisons, les garages de copropriété et les entreprises — nous évaluons le passage des câbles, la puissance disponible et les protections nécessaires.",
+    "ev.q4": "Dans quelles zones intervenez-vous ?",
+    "ev.a4": "Notre siège est à Lousada et nous installons surtout dans le nord du Portugal (Porto, Penafiel, Santo Tirso, Marco de Canaveses et environs), mais nous étudions les demandes de tout le pays.",
+    "sol.q1": "Combien puis-je économiser avec des panneaux solaires ?",
+    "sol.a1": "Cela dépend de votre consommation et de votre profil d'utilisation. Nous dimensionnons le système à partir de votre consommation réelle — c'est pourquoi nous demandons votre facture moyenne dans le formulaire — et présentons l'estimation dans la proposition.",
+    "sol.q2": "Vous occupez-vous des démarches et du raccordement ?",
+    "sol.a2": "Oui, le service est clé en main : étude, installation, démarches administratives et raccordement au réseau.",
+    "sol.q3": "Les batteries valent-elles la peine ?",
+    "sol.a3": "Cela dépend de votre profil de consommation, surtout de votre consommation nocturne. Nous l'analysons dans l'étude et recommandons la solution au meilleur rendement.",
+    "sol.q4": "Combien de temps dure l'installation ?",
+    "sol.a4": "Pour une installation résidentielle typique, le montage prend quelques jours. Le délai exact dépend de la taille du système et est indiqué dans la proposition.",
   }
 };

@@ -1,0 +1,29 @@
+# Grupo LSC (Lusocabo)
+
+> Empresa portuguesa de engenharia e instalações com sede em Lousada (Porto), em atividade desde 1999. Áreas: redes de fibra ótica (FTTH), instalações elétricas, carregadores para veículos elétricos, centrais solares fotovoltaicas e construção civil (incluindo remodelação de casas antigas). Opera em Portugal, Espanha, França e Itália. Site em português, inglês e francês.
+
+Entidade legal: LUSOCABO — Tecnologias e Telecomunicações, Lda. · NIF PT515729493 · Rua da Lameira 159, 4620-459 Ordem, Lousada, Portugal.
+
+## Páginas principais
+
+- [Início](https://lusocabo.com/): apresentação do grupo, áreas de negócio, projetos em destaque, testemunhos e contactos
+- [Telecomunicações](https://lusocabo.com/telecom.html): projeto, construção e manutenção de redes FTTH para operadores (MEO, NOS, Vodafone, DIGI, DSTelecom, SFR, MasOrange)
+- [Eletricidade Geral](https://lusocabo.com/elec.html): instalações elétricas de baixa e média tensão, automação, quadros e gestão técnica
+- [Carregadores VE](https://lusocabo.com/carregadores.html): fornecimento e instalação de carregadores para veículos elétricos (incluindo Tesla) em moradias, condomínios e empresas — com formulário de orçamento gratuito
+- [Energias Renováveis](https://lusocabo.com/renovaveis.html): centrais solares fotovoltaicas chave-na-mão para autoconsumo, em Portugal e França — com formulário de orçamento gratuito
+- [Construção Civil](https://lusocabo.com/civil.html): obras de apoio a infraestruturas de redes e house flipping (remodelação de casas antigas)
+
+## Contactos
+
+- Telefone: +351 255 812 525 (rede fixa nacional)
+- Email: geral@lusocabo.com
+- Pedidos de orçamento de carregadores VE: https://lusocabo.com/carregadores.html#orcamento
+- Pedidos de orçamento solar: https://lusocabo.com/renovaveis.html#orcamento
+
+## Opcional
+
+- [Política de Privacidade](https://lusocabo.com/privacidade.html)
+
+## English summary
+
+LSC Group (Lusocabo) is a Portuguese engineering and installations company based in Lousada (Porto), operating since 1999 in Portugal, Spain, France and Italy. Services: FTTH fibre-optic networks, electrical installations, EV charger installation (free quotes at /carregadores.html), turnkey photovoltaic solar plants (free quotes at /renovaveis.html#orcamento) and civil construction including renovation of old houses. Contact: geral@lusocabo.com · +351 255 812 525.
