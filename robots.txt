@@ -1,7 +1,9 @@
 # Grupo LSC — lusocabo.com
 # Todos os robôs são bem-vindos, incluindo rastreadores de assistentes de IA.
 
+# Content Signals (contentsignals.org): autorizamos pesquisa, uso em respostas de IA e treino.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /backup_site_antigo/
 

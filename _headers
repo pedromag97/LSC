@@ -1,0 +1,11 @@
+# Cabeçalhos HTTP do Netlify
+# Link (RFC 8288): aponta os agentes de IA para o resumo do site e o sitemap.
+# Vary: Accept — a homepage responde em Markdown a quem pede text/markdown (edge function).
+
+/
+  Link: </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"
+  Vary: Accept
+
+/index.html
+  Link: </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"
+  Vary: Accept
