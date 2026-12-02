@@ -23,6 +23,9 @@ Site institucional do **Grupo LSC / Lusocabo** (lusocabo.com) — Telecomunicaç
 ## Assistentes de IA (AEO — ChatGPT, Claude, Perplexity)
 - O site é otimizado para aparecer nas respostas de assistentes: `llms.txt` na raiz (resumo da empresa/serviços/contactos — manter atualizado quando os serviços mudarem), `robots.txt` autoriza explicitamente os bots de IA, homepage com schema `Organization+LocalBusiness` (geo, áreas), e FAQ com schema `FAQPage` em `carregadores.html` e `renovaveis.html` (perguntas nas 3 línguas em `i18n.js`, cópia PT estática no JSON-LD do head — manter os dois sincronizados).
 - O ChatGPT pesquisa via índice do Bing — o dono deve registar o site no Bing Webmaster Tools e no Google Search Console (pendente).
+- **Texto PT sempre no HTML**: os robôs de IA não executam JavaScript. Todo o elemento `data-i18n`/`data-i18n-html` tem de ter o texto PT escrito no HTML (o JS só o substitui por EN/FR). Nunca deixar `<p data-i18n="x"></p>` vazio. Para preencher em massa: script Node que avalia `i18n.js` com `vm` e preenche os vazios (commit 60c6d47).
+- **Teste isitagentready.com (Cloudflare)**: `_headers` envia `Link` para `llms.txt`/sitemap; `netlify/edge-functions/markdown.js` responde em Markdown (conteúdo do `llms.txt`) a `Accept: text/markdown` na homepage; `robots.txt` tem `Content-Signal`. A categoria API/MCP/Skills não se aplica a este site — não perseguir.
+- **IndexNow (Bing)**: chave em `a4cb1c053f49228581628aa591c74a3f.txt` na raiz (tem de ficar pública). Após publicar páginas novas/alteradas, notificar: `POST https://api.indexnow.org/indexnow` com `{host:"lusocabo.com", key, keyLocation, urlList}`.
 
 ## Regras e cuidados
 - **Codificação**: cuidado com scripts PowerShell gravados em ficheiro .ps1 e executados no PS 5.1 — texto acentuado fica duplamente codificado (já aconteceu; corrigido no commit fdf8d02). Preferir a ferramenta Edit para conteúdo com acentos.
